@@ -14,13 +14,15 @@
 </p>
 
 ```text
-   _____ __         __   ________              __
-  / ___// /__  ___ / /__/ ____/ /_  ___  ___  / /_
-  \__ \/ / _ \/ _ \/ //_/ /   / __ \/ _ \/ _ \/ __/
- ___/ / /  __/  __/ ,< / /___/ / / /  __/  __/ /_
-/____/_/\___/\___/_/|_|\____/_/ /_/\___/\___/\__/
-
-        memory search  ·  speed control  ·  root
++----------------------------------------------------+
+|    _____ __         __   ________              __  |
+|   / ___// /__  ___ / /__/ ____/ /_  ___  ___  / /_ |
+|   \__ \/ / _ \/ _ \/ //_/ /   / __ \/ _ \/ _ \/ __/ |
+|  ___/ / /  __/  __/ ,< / /___/ / / /  __/  __/ /_  |
+| /____/_/\___/\___/_/|_|\____/_/ /_/\___/\___/\__/  |
+|                                                    |
+|        memory search · speed control · root        |
++----------------------------------------------------+
 ```
 
 SleekCheet is a small, fast toolbox for tinkering with games on a rooted Android device. Search a game's memory, narrow down the values you care about, and bend game speed up or down — all from one sleek, minimal app.
