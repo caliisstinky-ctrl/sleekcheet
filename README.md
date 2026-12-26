@@ -1,6 +1,55 @@
-<p align="center">
-  <img src="assets/banner.svg" alt="SleekCheet — a sleek root game toolbox for Android" width="100%" />
-</p>
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sleekcheet-banner.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/sleekcheet-banner-light.svg">
+  <img alt="SleekCheet — Your data. Your toolbox." src="assets/sleekcheet-banner.svg" width="100%">
+</picture>
+
+### Your data. Your toolbox.
+
+![version](https://img.shields.io/badge/version-v0.4.0-A78BFA?style=flat-square&labelColor=0B0714) ![Android](https://img.shields.io/badge/Android-8.0%2B-A78BFA?style=flat-square&labelColor=0B0714) ![license](https://img.shields.io/badge/license-MIT-A78BFA?style=flat-square&labelColor=0B0714) ![by](https://img.shields.io/badge/by-Cali-FF5CA8?style=flat-square&labelColor=0B0714)
+
+[Download](https://github.com/caliisstinky-ctrl/sleekcheet/releases/latest) · [Features](#features) · [Install](#install) · [Screenshots](#screenshots) · [Support](#support)
+
+*Vibe coded by Cali + Cali's Musekick.*
+
+</div>
+
+---
+
+## Features
+
+| | |
+|---|---|
+| **Memory search + freeze** | Find a value, refine it, edit it, freeze it. |
+| **Saves editors** | Prefs, SQLite, DataStore, files, and hex — in one place. |
+| **Script library** | Templates plus your own saved scripts, variables included. |
+| **Speed controls** | Pause, slow-mo, and time jump from a floating bubble. |
+| **No paid unlocks** | Everything in the app is in the app. No daily limits. |
+| **No internet** | No INTERNET permission, no accounts, no tracking. |
+
+## Install
+
+> [!TIP]
+> Install the APK (installs over older builds, data kept), grant root when you first run a scan, and pick your target app.
+
+## Screenshots
+
+<!-- Real device screenshots go here before publishing. Do not mock these up:
+     capture on a Pixel, drop PNGs in assets/screenshots/, and list them below. -->
+
+| Home | Settings | Detail |
+|---|---|---|
+| _screenshot pending_ | _screenshot pending_ | _screenshot pending_ |
+
+## Honest notes
+
+> [!NOTE]
+> Server-side values may revert, and writing memory can crash the target app. Background watch never spawns su prompts.
+
+<details>
+<summary><b>Full changelog and deep feature list</b></summary>
 
 <h1 align="center">🐆 SleekCheet</h1>
 
@@ -64,3 +113,24 @@ Open the project in Android Studio, or build from the command line:
 ---
 
 <p align="center">Made by <strong>Cali</strong> · FOSS · vibe coded with Muse, your personal agent</p>
+
+</details>
+
+<details>
+<summary><b>Credits and inspirations</b></summary>
+
+CheatDroid and Game Killer flows — rebuilt original, free, and offline.
+
+Design system: Phantom Violet AMOLED — true black, violet glass, purple
+accent, pink micro accent only.
+
+</details>
+
+## Support
+
+Free and open source, forever. If it helps you, a tip helps fund more
+build time: [ko-fi.com/funsizedcali](https://ko-fi.com/funsizedcali)
+
+## License
+
+MIT © 2026 Cali
